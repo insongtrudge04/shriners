@@ -2,147 +2,190 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | Rizal Shrine Dapitan</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/jpeg" href="images/logo_new.jpg">
-    <link rel="stylesheet" href="css/style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Rizal Shrine Dapitan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/jpeg" href="images/logo_new.jpg">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <nav class="navbar" id="navbar">
-        <div class="container">
-            <a href="index.html" class="logo">
-                <img src="images/logo_new.jpg" alt="Rizal Shrine Logo" class="nav-logo">
-                 RIZAL SHRINE<span>| Dapitan City</span>
-            </a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="attractions.html">Attractions</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="quiz.html">Quiz</a></li>
-                <li><a href="contact.html" class="active">Contact</a></li>
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container flex justify-between items-center" style="margin:0;padding:0;">
+      <a href="index.html" class="logo flex items-center gap-3 text-primary font-display font-bold text-xl whitespace-nowrap">
+        <img src="images/logo_new.jpg" alt="Rizal Shrine Logo" class="h-9 w-9 rounded-full object-cover">
+        RIZAL SHRINE<span class="font-normal text-accent">| Dapitan City</span>
+      </a>
+      <ul class="nav-links flex gap-10 list-none">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="attractions.html" class="nav-link">Attractions</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+      <div class="menu-toggle hidden flex-col gap-1.5 cursor-pointer z-50" id="menu-toggle">
+        <span class="block w-7 h-0.5 bg-primary rounded"></span>
+        <span class="block w-7 h-0.5 bg-primary rounded"></span>
+        <span class="block w-7 h-0.5 bg-primary rounded"></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SMALL -->
+  <header class="hero hero-small" style="background-image: url('images/museum-v2.jpg');">
+    <div class="hero-overlay"></div>
+    <div class="hero-content text-center">
+      <h1 class="text-white hero-fade">Connect with History</h1>
+      <p class="text-white/75 hero-fade">Plan your visit or reach out for historical inquiries.</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- CONTACT SECTION -->
+    <section class="section" style="padding-top:6rem;position:relative;background-image:url('images/casa-redonda.jpg');background-size:cover;background-position:center;background-attachment:fixed;">
+      <div style="position:absolute;inset:0;background:rgba(255,255,255,0.88);backdrop-filter:blur(8px);"></div>
+      <div class="container" style="position:relative;z-index:1;">
+        <div class="grid gap-16 items-center" style="grid-template-columns:1fr 1.2fr;">
+          <!-- Contact Info -->
+          <div class="reveal reveal-left">
+            <span class="eyebrow text-accent">Get In Touch</span>
+            <h2 class="section-title">Visitor Information</h2>
+            <p class="text-text-muted mb-8 leading-relaxed">Have questions about group tours, museum accessibility, or research materials? Contact our office directly.</p>
+            <ul class="space-y-6">
+              <li class="flex gap-4 items-start">
+                <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background:rgba(35,75,32,0.1);">
+                  <svg width="18" height="18" fill="none" stroke="#234B20" stroke-width="2" viewBox="0 0 24 24"><path d="M12 21s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 7.2C20 16.5 12 21 12 21z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <span class="font-bold text-primary block mb-0.5">Location</span>
+                  <span class="text-text-muted text-sm">Brgy. Talisay, Dapitan City, Zamboanga del Norte, Philippines</span>
+                </div>
+              </li>
+              <li class="flex gap-4 items-start">
+                <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background:rgba(35,75,32,0.1);">
+                  <svg width="18" height="18" fill="none" stroke="#234B20" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <div>
+                  <span class="font-bold text-primary block mb-0.5">Hours</span>
+                  <span class="text-text-muted text-sm">Tuesday – Sunday, 8:00 AM – 4:00 PM</span>
+                </div>
+              </li>
+              <li class="flex gap-4 items-start">
+                <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background:rgba(35,75,32,0.1);">
+                  <svg width="18" height="18" fill="none" stroke="#234B20" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.63 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.82a16 16 0 0 0 6 6l.86-.87a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.34 16l-.42.92z"/></svg>
+                </div>
+                <div>
+                  <span class="font-bold text-primary block mb-0.5">Phone</span>
+                  <span class="text-text-muted text-sm">0997 425 7740</span>
+                </div>
+              </li>
             </ul>
-            <div class="menu-toggle" id="menu-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+          </div>
+
+          <!-- Inquiry Form -->
+          <div class="contact-form reveal reveal-right">
+            <span class="eyebrow text-accent">Digital Concierge</span>
+            <h2 class="font-display font-bold text-2xl text-primary mt-1 mb-2">Inquiry Form</h2>
+            <p class="text-text-muted text-sm mb-8">Your message will be sent directly to our heritage management team.</p>
+            <form id="contactForm" action="https://formspree.io/f/mpqyerqd" method="POST">
+              <div class="grid gap-4 mb-4" style="grid-template-columns:1fr 1fr;">
+                <div>
+                  <label class="block text-xs font-semibold text-accent mb-1.5" for="name">Full Name</label>
+                  <input class="form-input" type="text" id="name" name="name" required placeholder="Dr. Juana Dela Cruz">
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-accent mb-1.5" for="email">Email Address</label>
+                  <input class="form-input" type="email" id="email" name="_replyto" required placeholder="contact@example.com">
+                </div>
+              </div>
+              <div class="mb-4">
+                <label class="block text-xs font-semibold text-accent mb-1.5" for="subject">Subject</label>
+                <input class="form-input" type="text" id="subject" name="subject" required placeholder="Research / Tour Inquiry">
+              </div>
+              <div class="mb-6">
+                <label class="block text-xs font-semibold text-accent mb-1.5" for="message">Your Message</label>
+                <textarea class="form-input" id="message" name="message" rows="4" required placeholder="How can we assist your visit?" style="resize:vertical;"></textarea>
+              </div>
+              <input type="hidden" name="_to" value="rizalshrine7101@gmail.com">
+              <button type="submit" class="btn-primary w-full" style="width:100%;justify-content:center;">
+                Transmit Inquiry
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+              </button>
+            </form>
+          </div>
         </div>
-    </nav>
+      </div>
+    </section>
 
-    <header class="hero hero-small" style="background-image: url('images/museum-v2.jpg');">
-        <div class="hero-overlay"></div>
-        <div class="container hero-content">
-            <h1>Connect with History</h1>
-            <p>Plan your visit or reach out for historical inquiries.</p>release notes after an update
-
-Release date: March 18, 2026
-
-
+    <!-- MAP -->
+    <section class="section secondary-bg" id="map">
+      <div class="container">
+        <div class="text-center mb-12 reveal reveal-up">
+          <span class="eyebrow text-accent">Location Hub</span>
+          <h2 class="section-title" style="margin-bottom:0.5rem;">Find the Shrine</h2>
         </div>
-    </header>
-
-    <main>
-        <section class="contact-section" style="background-image: url('images/casa-redonda.jpg');">
-            <div class="hero-overlay" style="background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(8px);"></div>
-            <div class="container contact-container">
-                <div class="contact-info reveal reveal-left">
-                    <h2 class="section-title">Visitor Information</h2>
-                    <p>Have questions about group tours, museum accessibility, or research materials? Contact our office directly.</p>
-                    <ul class="contact-info-list" style="margin-top: 2rem; list-style: none;">
-                        <li style="margin-bottom: 1.5rem;">
-                            <span style="font-weight: 700; color: var(--accent); display: block; margin-bottom: 0.25rem;">Location:</span>
-                            <div style="color: var(--text-muted);">Brgy. Talisay, Dapitan City, Zamboanga del Norte, Philippines</div>
-                        </li>
-                        <li style="margin-bottom: 1.5rem;">
-                            <span style="font-weight: 700; color: var(--accent); display: block; margin-bottom: 0.25rem;">Hours:</span>
-                            <div style="color: var(--text-muted);">Tue – Sun, 8:00 AM – 4:00 PM</div>
-                        </li>
-                    
-                        <li style="margin-bottom: 1.5rem;">
-                            <span style="font-weight: 700; color: var(--accent); display: block; margin-bottom: 0.25rem;">Phone:</span>
-                            <div style="color: var(--text-muted);">0997 425 7740</div>
-                        </li>
-                </div>
-                <div class="contact-form glass reveal reveal-right">
-                    <span class="eyebrow">Digital Concierge</span>
-                    <h2 class="section-title" style="margin-bottom: 2rem;">Inquiry Form</h2>
-                    <p style="margin-bottom: 2.5rem; color: var(--text-muted);">Your message will be transmitted directly to our heritage management team.</p>
-                    <form id="contactForm" action="https://formspree.io/f/mpqyerqd" method="POST">
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="name">Full Name</label>
-                                <input type="text" id="name" name="name" required placeholder="Dr. Juana Dela Cruz">
-                            </div>
-                            <div class="form-group">
-                                <label for="email">Email Address</label>
-                                <input type="email" id="email" name="_replyto" required placeholder="contact@example.com">
-                            </div>
-                        </div>
-                        <div class="form-group">
-                            <label for="subject">Subject</label>
-                            <input type="text" id="subject" name="subject" required placeholder="Research / Tour Inquiry">
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Your Message</label>
-                            <textarea id="message" name="message" rows="4" required placeholder="How can we assist your visit?"></textarea>
-                        </div>
-                        <!-- Hidden field to specify recipient if using a service or just as metadata -->
-                        <input type="hidden" name="_to" value="rizalshrine7101@gmail.com">
-                        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; padding: 1.4rem;">
-                            Transmit Inquiry
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
-                            </svg>
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </section>
-
-        <!-- Interactive Map Section -->
-        <section class="section map-section" id="map">
-            <div class="container">
-                <div class="section-header text-center reveal">
-                    <span class="eyebrow">Location Hub</span>
-                    <h2 class="section-title">Rizal Park and Shrine Location</h2>
-                </div>
-                <div class="map-card glass reveal" style="padding: 1rem; position: relative;">
-                    <iframe 
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15764.957242858593!2d123.4221269!3d8.6553861!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3253b6faac1c3c43%3A0x639016e3f32e8587!2sRizal%20Park%20(Dapitan%20City%20Plaza)!5e0!3m2!1sen!2sph!4v1711115678901!5m2!1sen!2sph" 
-                        width="100%" 
-                        height="600" 
-                        style="border:0; border-radius: calc(var(--radius) - 1rem); min-height: 500px;" 
-                        allowfullscreen="" 
-                        loading="lazy" 
-                        referrerpolicy="no-referrer-when-downgrade">
-                    </iframe>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container text-center">
-            <p>&copy; 2026 Rizal Shrine Dapitan City. Preserving National Heritage.</p>
-            <div class="social-links">
-                
-                <a href="#">Facebook</a>
-                <a href="#">Instagram</a>
-                <a href="disclaimer.html">Disclaimer</a>
-                
-            </div>
+        <div class="glass reveal reveal-up" style="padding:1rem;border-radius:28px;">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15764.957242858593!2d123.4221269!3d8.6553861!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3253b6faac1c3c43%3A0x639016e3f32e8587!2sRizal%20Park%20(Dapitan%20City%20Plaza)!5e0!3m2!1sen!2sph!4v1711115678901!5m2!1sen!2sph"
+            width="100%" height="560" style="border:0;border-radius:20px;min-height:480px;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
         </div>
-    </footer>
+      </div>
+    </section>
+  </main>
 
-    <script type="module" src="js/script.js"></script>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="grid gap-12 mb-12" style="grid-template-columns:2fr 1fr 1fr;">
+        <div>
+          <a href="index.html" class="logo flex items-center gap-3 mb-4">
+            <img src="images/logo_new.jpg" alt="Rizal Shrine Logo" class="h-10 w-10 rounded-full object-cover">
+            <span class="font-display font-bold text-primary text-lg">RIZAL SHRINE <span class="font-normal text-accent">| Dapitan City</span></span>
+          </a>
+          <p class="text-text-muted text-sm leading-relaxed max-w-xs">Preserving the legacy of Dr. Jose Rizal and the historical sanctuary of his four-year exile in Talisay, Dapitan City.</p>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-primary mb-5 text-sm uppercase tracking-widest">Quick Links</h4>
+          <ul class="space-y-2.5">
+            <li><a href="index.html" class="text-text-muted text-sm hover:text-accent transition-colors">Home</a></li>
+            <li><a href="about.html" class="text-text-muted text-sm hover:text-accent transition-colors">About</a></li>
+            <li><a href="attractions.html" class="text-text-muted text-sm hover:text-accent transition-colors">Attractions</a></li>
+            <li><a href="gallery.html" class="text-text-muted text-sm hover:text-accent transition-colors">Gallery</a></li>
+            <li><a href="quiz.html" class="text-text-muted text-sm hover:text-accent transition-colors">Quiz</a></li>
+            <li><a href="contact.html" class="text-text-muted text-sm hover:text-accent transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-primary mb-5 text-sm uppercase tracking-widest">Visit Info</h4>
+          <ul class="space-y-3">
+            <li class="text-text-muted text-sm"><span class="font-semibold text-primary">Hours:</span><br>Tue–Sun, 8AM–4PM</li>
+            <li class="text-text-muted text-sm"><span class="font-semibold text-primary">Location:</span><br>Brgy. Talisay, Dapitan City</li>
+            <li class="text-text-muted text-sm"><span class="font-semibold text-primary">Admission:</span><br>Free (Park) · Small fee (Museum)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t pt-6 flex justify-between items-center flex-wrap gap-4" style="border-color:rgba(35,75,32,0.12);">
+        <p class="text-text-muted text-sm">&copy; 2026 Rizal Shrine Dapitan City. Preserving National Heritage.</p>
+        <div class="flex gap-6">
+          <a href="#" class="text-text-muted text-sm hover:text-accent transition-colors">Facebook</a>
+          <a href="#" class="text-text-muted text-sm hover:text-accent transition-colors">Instagram</a>
+          <a href="disclaimer.html" class="text-text-muted text-sm hover:text-accent transition-colors">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
 
+  <!-- FLOATING SHARE BUTTON -->
+  <button id="shareBtn" data-tooltip="Share Contact Info" style="position:fixed;bottom:2rem;right:2rem;width:56px;height:56px;z-index:90;border:1px solid rgba(255,255,255,0.2);display:flex;align-items:center;justify-content:center;border-radius:50%;color:white;box-shadow:0 20px 40px rgba(0,0,0,0.2);" class="btn-primary">
+    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+  </button>
+
+  <script type="module" src="js/script.js"></script>
 </body>
-
 </html>

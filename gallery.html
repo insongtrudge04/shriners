@@ -2,102 +2,146 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gallery | Rizal Shrine Dapitan</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/jpeg" href="images/logo_new.jpg">
-    <link rel="stylesheet" href="css/style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Rizal Shrine Dapitan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/jpeg" href="images/logo_new.jpg">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <nav class="navbar" id="navbar">
-        <div class="container">
-            <a href="index.html" class="logo">
-                <img src="images/logo_new.jpg" alt="Rizal Shrine Logo" class="nav-logo">
-                 RIZAL SHRINE<span>| Dapitan City</span>
-            </a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="attractions.html">Attractions</a></li>
-                <li><a href="gallery.html" class="active">Gallery</a></li>
-                <li><a href="quiz.html">Quiz</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-            <div class="menu-toggle" id="menu-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-    </nav>
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container flex justify-between items-center" style="margin:0;padding:0;">
+      <a href="index.html" class="logo flex items-center gap-3 text-primary font-display font-bold text-xl whitespace-nowrap">
+        <img src="images/logo_new.jpg" alt="Rizal Shrine Logo" class="h-9 w-9 rounded-full object-cover">
+        RIZAL SHRINE<span class="font-normal text-accent">| Dapitan City</span>
+      </a>
+      <ul class="nav-links flex gap-10 list-none">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="attractions.html" class="nav-link">Attractions</a></li>
+        <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+        <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="menu-toggle hidden flex-col gap-1.5 cursor-pointer z-50" id="menu-toggle">
+        <span class="block w-7 h-0.5 bg-primary rounded"></span>
+        <span class="block w-7 h-0.5 bg-primary rounded"></span>
+        <span class="block w-7 h-0.5 bg-primary rounded"></span>
+      </div>
+    </div>
+  </nav>
 
-    <header class="hero hero-small" style="background-image: url('images/beach.png');">
-        <div class="hero-overlay"></div>
-        <div class="container hero-content">
-            <h1>Sanctuary Through the Lens</h1>
-            <p>Capturing the beauty and heritage of Talisay.</p>
-        </div>
-    </header>
+  <!-- HERO SMALL -->
+  <header class="hero hero-small" style="background-image: url('images/beach.png');">
+    <div class="hero-overlay"></div>
+    <div class="hero-content text-center">
+      <h1 class="text-white hero-fade">Sanctuary Through the Lens</h1>
+      <p class="text-white/75 hero-fade">Capturing the beauty and heritage of Talisay.</p>
+    </div>
+  </header>
 
-    <main class="container gallery-container">
-        <div class="gallery-grid stagger">
-            <div class="gallery-item">
-                <img src="images/casa-cuadrada.jpg" alt="Gallery Casa Cuadrada">
-                <div class="overlay"><h4>Casa Cuadrada</h4></div>
-            </div>
-             <div class="gallery-item">
-                <img src="images/casa-redonda.jpg" alt="Gallery Casa Redonda">
-                 <div class="overlay"><h4>Casa Redonda</h4></div>
-            </div>
-             <div class="gallery-item">
-                <img src="images/museum-v2.jpg" alt="Gallery Museum">
-                 <div class="overlay"><h4>Museum</h4></div>
-            </div>
-             <div class="gallery-item">
-                <img src="images/beach.png" alt="Gallery Beach">
-                 <div class="overlay"><h4>Beach Shore</h4></div>
-            </div>
-             <div class="gallery-item">
-                <img src="images/artifacts.png" alt="Gallery Artifacts">
-                 <div class="overlay"><h4>Medical Tools</h4></div>
-            </div>
-             <div class="gallery-item">
-                <img src="images/grounds_v2.jpg" alt="Gallery Grounds">
-                 <div class="overlay"><h4>Shrine Grounds</h4></div>
-            </div>
-             <div class="gallery-item">
-                <img src="images/hero-bg-v2.jpg" alt="Gallery Hero">
-                 <div class="overlay"><h4>Estate Entrance</h4></div>
-            </div>
-             <div class="gallery-item">
-                <img src="images/hero-in-exile.png" alt="Gallery Portrait">
-                 <div class="overlay"><h4>Historical Portrait</h4></div>
-            </div>
-             <div class="gallery-item">
-                <img src="images/restored_view_v2.jpg" alt="Restored View of Shrine">
-                 <div class="overlay"><h4>Restored View</h4></div>
-            </div>
-        </div>
-    </main>
+  <main class="container" style="padding-top:6rem;padding-bottom:6rem;">
+    <!-- FILTER TABS -->
+    <div class="flex flex-wrap gap-3 justify-center mb-12 reveal reveal-up">
+      <button class="filter-tab active" data-filter="all">All Photos</button>
+      <button class="filter-tab" data-filter="structures">Structures</button>
+      <button class="filter-tab" data-filter="nature">Nature</button>
+      <button class="filter-tab" data-filter="artifacts">Artifacts &amp; History</button>
+    </div>
 
-    <footer class="footer">
-        <div class="container text-center">
-            <p>&copy; 2026 Rizal Shrine Dapitan City. Preserving National Heritage.</p>
-            <div class="social-links">
-                
-                <a href="#">Facebook</a>
-                <a href="#">Instagram</a>
-                <a href="disclaimer.html">Disclaimer</a>
-                
-            </div>
-        </div>
-    </footer>
+    <!-- GALLERY GRID -->
+    <div class="grid gap-4 stagger" style="grid-template-columns:repeat(auto-fill,minmax(380px,1fr));">
+      <div class="gallery-item" data-category="structures">
+        <img src="images/casa-cuadrada.jpg" alt="Casa Cuadrada" loading="lazy">
+        <div class="gallery-overlay"><h4 class="font-display font-bold text-lg">Casa Cuadrada</h4></div>
+      </div>
+      <div class="gallery-item" data-category="structures">
+        <img src="images/casa-redonda.jpg" alt="Casa Redonda" loading="lazy">
+        <div class="gallery-overlay"><h4 class="font-display font-bold text-lg">Casa Redonda</h4></div>
+      </div>
+      <div class="gallery-item" data-category="structures">
+        <img src="images/museum-v2.jpg" alt="Rizaliana Museum" loading="lazy">
+        <div class="gallery-overlay"><h4 class="font-display font-bold text-lg">Rizaliana Museum</h4></div>
+      </div>
+      <div class="gallery-item" data-category="nature">
+        <img src="images/beach.png" alt="Talisay Beach Shore" loading="lazy">
+        <div class="gallery-overlay"><h4 class="font-display font-bold text-lg">Beach Shore</h4></div>
+      </div>
+      <div class="gallery-item" data-category="artifacts">
+        <img src="images/artifacts.png" alt="Medical Artifacts and Tools" loading="lazy">
+        <div class="gallery-overlay"><h4 class="font-display font-bold text-lg">Medical Tools</h4></div>
+      </div>
+      <div class="gallery-item" data-category="nature">
+        <img src="images/grounds_v2.jpg" alt="Shrine Grounds" loading="lazy">
+        <div class="gallery-overlay"><h4 class="font-display font-bold text-lg">Shrine Grounds</h4></div>
+      </div>
+      <div class="gallery-item" data-category="nature">
+        <img src="images/hero-bg-v2.jpg" alt="Estate Entrance" loading="lazy">
+        <div class="gallery-overlay"><h4 class="font-display font-bold text-lg">Estate Entrance</h4></div>
+      </div>
+      <div class="gallery-item" data-category="artifacts">
+        <img src="images/hero-in-exile.png" alt="Historical Portrait of Rizal" loading="lazy">
+        <div class="gallery-overlay"><h4 class="font-display font-bold text-lg">Historical Portrait</h4></div>
+      </div>
+      <div class="gallery-item" data-category="structures">
+        <img src="images/restored_view_v2.jpg" alt="Restored View of the Shrine" loading="lazy">
+        <div class="gallery-overlay"><h4 class="font-display font-bold text-lg">Restored View</h4></div>
+      </div>
+    </div>
+  </main>
 
-    <script type="module" src="js/script.js"></script>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="grid gap-12 mb-12" style="grid-template-columns:2fr 1fr 1fr;">
+        <div>
+          <a href="index.html" class="logo flex items-center gap-3 mb-4">
+            <img src="images/logo_new.jpg" alt="Rizal Shrine Logo" class="h-10 w-10 rounded-full object-cover">
+            <span class="font-display font-bold text-primary text-lg">RIZAL SHRINE <span class="font-normal text-accent">| Dapitan City</span></span>
+          </a>
+          <p class="text-text-muted text-sm leading-relaxed max-w-xs">Preserving the legacy of Dr. Jose Rizal and the historical sanctuary of his four-year exile in Talisay, Dapitan City.</p>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-primary mb-5 text-sm uppercase tracking-widest">Quick Links</h4>
+          <ul class="space-y-2.5">
+            <li><a href="index.html" class="text-text-muted text-sm hover:text-accent transition-colors">Home</a></li>
+            <li><a href="about.html" class="text-text-muted text-sm hover:text-accent transition-colors">About</a></li>
+            <li><a href="attractions.html" class="text-text-muted text-sm hover:text-accent transition-colors">Attractions</a></li>
+            <li><a href="gallery.html" class="text-text-muted text-sm hover:text-accent transition-colors">Gallery</a></li>
+            <li><a href="quiz.html" class="text-text-muted text-sm hover:text-accent transition-colors">Quiz</a></li>
+            <li><a href="contact.html" class="text-text-muted text-sm hover:text-accent transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-primary mb-5 text-sm uppercase tracking-widest">Visit Info</h4>
+          <ul class="space-y-3">
+            <li class="text-text-muted text-sm"><span class="font-semibold text-primary">Hours:</span><br>Tue–Sun, 8AM–4PM</li>
+            <li class="text-text-muted text-sm"><span class="font-semibold text-primary">Location:</span><br>Brgy. Talisay, Dapitan City</li>
+            <li class="text-text-muted text-sm"><span class="font-semibold text-primary">Admission:</span><br>Free (Park) · Small fee (Museum)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t pt-6 flex justify-between items-center flex-wrap gap-4" style="border-color:rgba(35,75,32,0.12);">
+        <p class="text-text-muted text-sm">&copy; 2026 Rizal Shrine Dapitan City. Preserving National Heritage.</p>
+        <div class="flex gap-6">
+          <a href="#" class="text-text-muted text-sm hover:text-accent transition-colors">Facebook</a>
+          <a href="#" class="text-text-muted text-sm hover:text-accent transition-colors">Instagram</a>
+          <a href="disclaimer.html" class="text-text-muted text-sm hover:text-accent transition-colors">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING SHARE BUTTON -->
+  <button id="shareBtn" data-tooltip="Share Gallery" style="position:fixed;bottom:2rem;right:2rem;width:56px;height:56px;z-index:90;border:1px solid rgba(255,255,255,0.2);display:flex;align-items:center;justify-content:center;border-radius:50%;color:white;box-shadow:0 20px 40px rgba(0,0,0,0.2);" class="btn-primary">
+    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+  </button>
+
+  <script type="module" src="js/script.js"></script>
 </body>
 </html>

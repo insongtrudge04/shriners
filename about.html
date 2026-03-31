@@ -2,130 +2,235 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About | Rizal Shrine Dapitan</title>
-    <meta name="description" content="Learn about the history and significance of the Rizal Shrine in Dapitan City.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/jpeg" href="images/logo_new.jpg">
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Rizal Shrine Dapitan</title>
+  <meta name="description" content="Learn about the history and significance of the Rizal Shrine in Dapitan City.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/jpeg" href="images/logo_new.jpg">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <nav class="navbar" id="navbar">
-        <div class="container">
-            <a href="index.html" class="logo">
-                <img src="images/logo_new.jpg" alt="Rizal Shrine Logo" class="nav-logo">
-                 RIZAL SHRINE<span>| Dapitan City</span>
-            </a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html" class="active">About</a></li>
-                <li><a href="attractions.html">Attractions</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="quiz.html">Quiz</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-            <div class="menu-toggle" id="menu-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container flex justify-between items-center" style="margin:0;padding:0;">
+      <a href="index.html" class="logo flex items-center gap-3 text-primary font-display font-bold text-xl whitespace-nowrap">
+        <img src="images/logo_new.jpg" alt="Rizal Shrine Logo" class="h-9 w-9 rounded-full object-cover">
+        RIZAL SHRINE<span class="font-normal text-accent">| Dapitan City</span>
+      </a>
+      <ul class="nav-links flex gap-10 list-none">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link active">About</a></li>
+        <li><a href="attractions.html" class="nav-link">Attractions</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="menu-toggle hidden flex-col gap-1.5 cursor-pointer z-50" id="menu-toggle">
+        <span class="block w-7 h-0.5 bg-primary rounded"></span>
+        <span class="block w-7 h-0.5 bg-primary rounded"></span>
+        <span class="block w-7 h-0.5 bg-primary rounded"></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SMALL -->
+  <header class="hero hero-small" style="background-image: url('images/grounds.png');">
+    <div class="hero-overlay"></div>
+    <div class="hero-content text-center">
+      <h1 class="text-white hero-fade">About the Shrine</h1>
+      <p class="text-white/75 hero-fade">A National Historical Landmark of the Philippines</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- INTRO SECTION -->
+    <section class="section" style="padding-top:6rem;">
+      <div class="container grid gap-20" style="grid-template-columns:1fr 1fr;align-items:center;">
+        <div class="reveal reveal-left">
+          <span class="eyebrow text-accent">A Living Testament</span>
+          <h2 class="section-title">The Legend of Talisay</h2>
+          <p class="lead">From 1892 to 1896, Dr. Jose Rizal spent his most productive years in this 16-hectare sanctuary.</p>
+          <p class="text-text-muted leading-relaxed">The shrine is more than a garden; it is a reconstruction of the original estate purchased by Rizal with his lottery winnings. Each structure tells a story of his daily life, his commitment to the community, and his unwavering love for his country.</p>
         </div>
-    </nav>
-
-    <header class="hero hero-small" style="background-image: url('images/grounds.png');">
-        <div class="hero-overlay"></div>
-        <div class="container hero-content">
-            <h1>About the Shrine</h1>
-            <p>A National Historical Landmark of the Philippines</p>
+        <div class="reveal reveal-right">
+          <div class="image-wrapper">
+            <img src="images/grounds_v2.jpg" alt="Rizal Shrine Grounds" class="w-full h-full object-cover">
+          </div>
         </div>
-    </header>
+      </div>
+    </section>
 
-    <main>
-        <section class="section">
-            <div class="container">
-                <div class="grid grid-2">
-                    <div class="about-text reveal reveal-left">
-                        <span class="eyebrow">A Living Testament</span>
-                        <h2 class="section-title">The Legend of Talisay</h2>
-                        <p class="lead">From 1892 to 1896, Dr. Jose Rizal spent his most productive years in this 16-hectare sanctuary.</p>
-                        <p>The shrine is more than a garden; it is a reconstruction of the original estate purchased by Rizal with his lottery winnings. Each structure tells a story of his daily life, his commitment to the community, and his unwavering love for his country.</p>
-                    </div>
-                    <div class="about-visual reveal reveal-right">
-                        <img src="images/grounds_v2.jpg" alt="Rizal Shrine Grounds" class="img-responsive rounded shadow">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Stats Dashboard -->
-        <section class="section secondary-bg">
-            <div class="container">
-                <div class="grid grid-3 stagger">
-                    <div class="stat-card text-center">
-                        <span class="stat-number">16</span>
-                        <p class="stat-label">Hectares of Parkland</p>
-                    </div>
-                    <div class="stat-card text-center">
-                        <span class="stat-number">4</span>
-                        <p class="stat-label">Years in Exile</p>
-                    </div>
-                    <div class="stat-card text-center">
-                        <span class="stat-number">50+</span>
-                        <p class="stat-label">Original Artifacts</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Legacy Pillars -->
-        <section class="section">
-            <div class="container">
-                <h2 class="section-title text-center reveal reveal-up">Pillars of Legacy</h2>
-                <div class="grid grid-3 stagger">
-                    <div class="card">
-                        <div class="card-content">
-                            <span class="eyebrow">Excellence</span>
-                            <h3>Science & Nature</h3>
-                            <p>Rizal discovered new species of beetles, frogs, and lizards during his time in Talisay, leaving a massive mark on Filipino biology.</p>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div class="card-content">
-                            <span class="eyebrow">Impact</span>
-                            <h3>Education</h3>
-                            <p>Establishing his own school, he taught local boys not only academics but also martial arts, swimming, and agriculture.</p>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div class="card-content">
-                            <span class="eyebrow">Service</span>
-                            <h3>Medicine</h3>
-                            <p>As an ophthalmic surgeon, he treated thousands of patients, often for free, including those traveling across the ocean to see him.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container text-center">
-            <p>&copy; 2026 Rizal Shrine Dapitan City. Preserving National Heritage.</p>
-            <div class="social-links">
-                
-                <a href="#">Facebook</a>
-                <a href="#">Instagram</a>
-                <a href="disclaimer.html">Disclaimer</a>
-                
-            </div>
+    <!-- ANIMATED STATS -->
+    <section class="section secondary-bg">
+      <div class="container">
+        <div class="text-center mb-12 reveal reveal-up">
+          <span class="eyebrow text-accent">By The Numbers</span>
+          <h2 class="section-title" style="margin-bottom:0.5rem;">Rizal's Legacy in Figures</h2>
         </div>
-    </footer>
+        <div class="grid gap-6 stagger" style="grid-template-columns:repeat(3,1fr);">
+          <div class="stat-card">
+            <span class="stat-number" data-count-to="16" data-suffix="+">16+</span>
+            <p class="stat-label">Hectares of Parkland</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-count-to="4">4</span>
+            <p class="stat-label">Years in Exile</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-count-to="50" data-suffix="+">50+</span>
+            <p class="stat-label">Original Artifacts</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <script type="module" src="js/script.js"></script>
+    <!-- VERTICAL TIMELINE -->
+    <section class="section">
+      <div class="container">
+        <div class="text-center mb-16 reveal reveal-up">
+          <span class="eyebrow text-accent">The Journey</span>
+          <h2 class="section-title" style="margin-bottom:0.5rem;">Four Years in Talisay</h2>
+          <p class="text-text-muted" style="max-width:500px;margin:0 auto;">A chronology of Rizal's most productive years in exile.</p>
+        </div>
+        <div class="timeline stagger">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content reveal reveal-right">
+              <span class="timeline-year">1892</span>
+              <h3 class="font-display font-bold text-primary text-xl mt-1 mb-2">Arrival in Dapitan</h3>
+              <p class="text-text-muted text-sm leading-relaxed">On July 17, 1892, Rizal arrived in Dapitan under the custody of Spanish authorities after being accused of sedition. He was placed under the custody of Fr. Antonio Obach.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content reveal reveal-left">
+              <span class="timeline-year">1893</span>
+              <h3 class="font-display font-bold text-primary text-xl mt-1 mb-2">Building the Estate</h3>
+              <p class="text-text-muted text-sm leading-relaxed">Using lottery winnings, Rizal purchased the 16-hectare property in Talisay. He designed and built the Casa Cuadrada and Casa Redonda, creating a self-sustaining community.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content reveal reveal-right">
+              <span class="timeline-year">1894</span>
+              <h3 class="font-display font-bold text-primary text-xl mt-1 mb-2">School & Medical Clinic</h3>
+              <p class="text-text-muted text-sm leading-relaxed">Rizal established a school teaching children reading, writing, Spanish, English, and practical arts. He also set up a free clinic, treating hundreds of patients including those from abroad.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content reveal reveal-left">
+              <span class="timeline-year">1895</span>
+              <h3 class="font-display font-bold text-primary text-xl mt-1 mb-2">Scientific Discoveries</h3>
+              <p class="text-text-muted text-sm leading-relaxed">Rizal made significant contributions to natural sciences, discovering three new species: a frog (<em>Rachophorus rizali</em>), a lizard (<em>Draco rizali</em>), and a beetle (<em>Apogonia rizali</em>).</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content reveal reveal-right">
+              <span class="timeline-year">1896</span>
+              <h3 class="font-display font-bold text-primary text-xl mt-1 mb-2">Departure & Martyrdom</h3>
+              <p class="text-text-muted text-sm leading-relaxed">On July 31, 1896, Rizal left Dapitan with permission to serve as a military doctor in Cuba. He was later arrested and executed in Bagumbayan, Manila, on December 30, 1896.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEGACY PILLARS WITH ICONS -->
+    <section class="section secondary-bg">
+      <div class="container">
+        <h2 class="section-title text-center reveal reveal-up" style="margin-bottom:3.5rem;">Pillars of Legacy</h2>
+        <div class="grid gap-8 stagger" style="grid-template-columns:repeat(3,1fr);">
+          <!-- Science Card -->
+          <div class="card">
+            <div class="p-8">
+              <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-5" style="background:rgba(35,75,32,0.1);">
+                <svg width="28" height="28" fill="none" stroke="#234B20" stroke-width="1.8" viewBox="0 0 24 24"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg>
+              </div>
+              <span class="eyebrow text-accent">Excellence</span>
+              <h3 class="font-display text-xl font-bold text-primary mt-1 mb-3">Science &amp; Nature</h3>
+              <p class="text-text-muted text-sm leading-relaxed">Rizal discovered new species of beetles, frogs, and lizards during his time in Talisay, leaving a massive mark on Filipino biology and natural science.</p>
+            </div>
+          </div>
+          <!-- Education Card -->
+          <div class="card">
+            <div class="p-8">
+              <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-5" style="background:rgba(35,75,32,0.1);">
+                <svg width="28" height="28" fill="none" stroke="#234B20" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 14l9-5-9-5-9 5 9 5z"/><path d="M12 14l6.16-3.422a12.083 12.083 0 0 1 .665 6.479A11.952 11.952 0 0 0 12 20.055a11.952 11.952 0 0 0-6.824-2.998 12.078 12.078 0 0 1 .665-6.479L12 14z"/></svg>
+              </div>
+              <span class="eyebrow text-accent">Impact</span>
+              <h3 class="font-display text-xl font-bold text-primary mt-1 mb-3">Education</h3>
+              <p class="text-text-muted text-sm leading-relaxed">Establishing his own school, he taught local boys not only academics but also martial arts, swimming, and agriculture — a complete education for life.</p>
+            </div>
+          </div>
+          <!-- Medicine Card -->
+          <div class="card">
+            <div class="p-8">
+              <div class="w-14 h-14 rounded-2xl flex items-center justify-center mb-5" style="background:rgba(35,75,32,0.1);">
+                <svg width="28" height="28" fill="none" stroke="#234B20" stroke-width="1.8" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              </div>
+              <span class="eyebrow text-accent">Service</span>
+              <h3 class="font-display text-xl font-bold text-primary mt-1 mb-3">Medicine</h3>
+              <p class="text-text-muted text-sm leading-relaxed">As an ophthalmic surgeon, he treated thousands of patients, often for free, including those traveling across the ocean to see him in Dapitan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="grid gap-12 mb-12" style="grid-template-columns:2fr 1fr 1fr;">
+        <div>
+          <a href="index.html" class="logo flex items-center gap-3 mb-4">
+            <img src="images/logo_new.jpg" alt="Rizal Shrine Logo" class="h-10 w-10 rounded-full object-cover">
+            <span class="font-display font-bold text-primary text-lg">RIZAL SHRINE <span class="font-normal text-accent">| Dapitan City</span></span>
+          </a>
+          <p class="text-text-muted text-sm leading-relaxed max-w-xs">Preserving the legacy of Dr. Jose Rizal and the historical sanctuary of his four-year exile in Talisay, Dapitan City.</p>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-primary mb-5 text-sm uppercase tracking-widest">Quick Links</h4>
+          <ul class="space-y-2.5">
+            <li><a href="index.html" class="text-text-muted text-sm hover:text-accent transition-colors">Home</a></li>
+            <li><a href="about.html" class="text-text-muted text-sm hover:text-accent transition-colors">About</a></li>
+            <li><a href="attractions.html" class="text-text-muted text-sm hover:text-accent transition-colors">Attractions</a></li>
+            <li><a href="gallery.html" class="text-text-muted text-sm hover:text-accent transition-colors">Gallery</a></li>
+            <li><a href="quiz.html" class="text-text-muted text-sm hover:text-accent transition-colors">Quiz</a></li>
+            <li><a href="contact.html" class="text-text-muted text-sm hover:text-accent transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-primary mb-5 text-sm uppercase tracking-widest">Visit Info</h4>
+          <ul class="space-y-3">
+            <li class="text-text-muted text-sm"><span class="font-semibold text-primary">Hours:</span><br>Tue–Sun, 8AM–4PM</li>
+            <li class="text-text-muted text-sm"><span class="font-semibold text-primary">Location:</span><br>Brgy. Talisay, Dapitan City</li>
+            <li class="text-text-muted text-sm"><span class="font-semibold text-primary">Admission:</span><br>Free (Park) · Small fee (Museum)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t pt-6 flex justify-between items-center flex-wrap gap-4" style="border-color:rgba(35,75,32,0.12);">
+        <p class="text-text-muted text-sm">&copy; 2026 Rizal Shrine Dapitan City. Preserving National Heritage.</p>
+        <div class="flex gap-6">
+          <a href="#" class="text-text-muted text-sm hover:text-accent transition-colors">Facebook</a>
+          <a href="#" class="text-text-muted text-sm hover:text-accent transition-colors">Instagram</a>
+          <a href="disclaimer.html" class="text-text-muted text-sm hover:text-accent transition-colors">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING SHARE BUTTON -->
+  <button id="shareBtn" data-tooltip="Share Timeline" style="position:fixed;bottom:2rem;right:2rem;width:56px;height:56px;z-index:90;border:1px solid rgba(255,255,255,0.2);display:flex;align-items:center;justify-content:center;border-radius:50%;color:white;box-shadow:0 20px 40px rgba(0,0,0,0.2);" class="btn-primary">
+    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+  </button>
+
+  <script type="module" src="js/script.js"></script>
 </body>
-
 </html>

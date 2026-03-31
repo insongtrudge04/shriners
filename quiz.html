@@ -2,286 +2,209 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jose Rizal Quiz | Rizal Shrine Dapitan</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/jpeg" href="images/logo_new.jpg">
-    <link rel="stylesheet" href="css/style.css">
-    <style>
-        .quiz-container {
-            max-width: 800px;
-            margin: 100px auto;
-            padding: 4rem;
-            min-height: 500px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }
-
-        .question-card {
-            display: none;
-            animation: fadeIn 0.5s ease-out;
-        }
-
-        .question-card.active {
-            display: block;
-        }
-
-        .options-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 1rem;
-            margin-top: 2.5rem;
-        }
-
-        .option-btn {
-            padding: 1.5rem 2rem;
-            background: rgba(255, 255, 255, 0.4);
-            backdrop-filter: blur(8px);
-            border: 1px solid rgba(255, 255, 255, 0.3);
-            border-radius: 16px;
-            cursor: pointer;
-            text-align: left;
-            font-size: 1.1rem;
-            font-weight: 500;
-            color: var(--primary);
-            transition: all 0.3s ease;
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .option-btn:hover {
-            background: rgba(255, 255, 255, 0.8);
-            transform: translateX(10px);
-            border-color: var(--accent);
-        }
-
-        .option-btn.selected {
-            background: var(--accent);
-            color: white;
-            border-color: var(--accent);
-        }
-
-        .quiz-progress {
-            height: 6px;
-            background: rgba(0, 0, 0, 0.05);
-            border-radius: 10px;
-            margin-bottom: 3rem;
-            overflow: hidden;
-        }
-
-        .progress-fill {
-            height: 100%;
-            background: var(--accent);
-            width: 0%;
-            transition: width 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-
-        .quiz-results {
-            display: none;
-            text-align: center;
-            animation: fadeIn 0.8s ease-out;
-        }
-
-        .quiz-results.active {
-            display: block;
-        }
-
-        .score-display {
-            font-size: 5rem;
-            font-weight: 700;
-            color: var(--accent);
-            margin: 2rem 0;
-            font-family: 'Outfit', sans-serif;
-        }
-
-        .result-message {
-            font-size: 1.5rem;
-            margin-bottom: 3rem;
-            color: var(--text-muted);
-        }
-
-        @media (max-width: 768px) {
-            .quiz-container {
-                padding: 2.5rem 1.5rem;
-                margin: 40px auto;
-            }
-            .option-btn {
-                padding: 1.2rem 1.5rem;
-                font-size: 1rem;
-            }
-            .score-display {
-                font-size: 3.5rem;
-            }
-            .section-title {
-                font-size: 1.75rem !important;
-            }
-        }
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jose Rizal Quiz | Rizal Shrine Dapitan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/jpeg" href="images/logo_new.jpg">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <nav class="navbar" id="navbar">
-        <div class="container">
-            <a href="index.html" class="logo">
-                <img src="images/logo_new.jpg" alt="Rizal Shrine Logo" class="nav-logo">
-                 RIZAL SHRINE<span>| Dapitan City</span>
-            </a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="attractions.html">Attractions</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="quiz.html" class="active">Quiz</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-            <div class="menu-toggle" id="menu-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container flex justify-between items-center" style="margin:0;padding:0;">
+      <a href="index.html" class="logo flex items-center gap-3 text-primary font-display font-bold text-xl whitespace-nowrap">
+        <img src="images/logo_new.jpg" alt="Rizal Shrine Logo" class="h-9 w-9 rounded-full object-cover">
+        RIZAL SHRINE<span class="font-normal text-accent">| Dapitan City</span>
+      </a>
+      <ul class="nav-links flex gap-10 list-none">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="attractions.html" class="nav-link">Attractions</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="quiz.html" class="nav-link active">Quiz</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="menu-toggle hidden flex-col gap-1.5 cursor-pointer z-50" id="menu-toggle">
+        <span class="block w-7 h-0.5 bg-primary rounded"></span>
+        <span class="block w-7 h-0.5 bg-primary rounded"></span>
+        <span class="block w-7 h-0.5 bg-primary rounded"></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SMALL -->
+  <header class="hero hero-small" style="background-image: url('images/hero-bg-v2.jpg');">
+    <div class="hero-overlay"></div>
+    <div class="hero-content text-center">
+      <h1 class="text-white hero-fade">Rizal Knowledge Quiz</h1>
+      <p class="text-white/75 hero-fade">Test your knowledge about the life and legacy of our national hero.</p>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:5rem;padding-bottom:6rem;">
+    <!-- QUIZ CONTAINER -->
+    <div class="glass reveal reveal-up" style="max-width:780px;margin:0 auto;padding:4rem;border-radius:28px;">
+
+      <!-- Progress Bar -->
+      <div style="height:6px;background:rgba(0,0,0,0.06);border-radius:10px;margin-bottom:3rem;overflow:hidden;">
+        <div id="progressFill" style="height:100%;background:linear-gradient(to right,#234B20,#4CAF50);width:0%;transition:width 0.5s cubic-bezier(0.4,0,0.2,1);border-radius:10px;"></div>
+      </div>
+
+      <!-- Questions injected here -->
+      <div id="quiz-content"></div>
+
+      <!-- Results -->
+      <div id="quiz-results" style="display:none;text-align:center;animation:fadeUp 0.8s ease-out;">
+        <div style="width:80px;height:80px;background:rgba(35,75,32,0.1);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;">
+          <svg width="36" height="36" fill="none" stroke="#234B20" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
         </div>
-    </nav>
-
-    <header class="hero hero-small" style="background-image: url('images/hero-bg-v2.jpg');">
-        <div class="hero-overlay"></div>
-        <div class="container hero-content">
-            <h1>Rizal Quiz</h1>
-            <p>Test your knowledge about the life and legacy of our national hero.</p>
+        <h2 class="font-display font-bold text-3xl text-primary mb-2">Quiz Complete!</h2>
+        <div id="finalScore" style="font-size:5rem;font-weight:700;font-family:'Outfit',sans-serif;background:linear-gradient(135deg,#1B3322,#4CAF50);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin:1rem 0;line-height:1;">0/5</div>
+        <p id="resultMsg" class="text-text-muted text-lg mb-10">Great effort! Keep exploring Rizal's legacy.</p>
+        <div class="flex gap-4 justify-center flex-wrap">
+          <button onclick="location.reload()" class="btn-primary">Try Again</button>
+          <a href="index.html" class="btn-outline">Back Home</a>
         </div>
-    </header>
+      </div>
+    </div>
+  </main>
 
-    <main class="container">
-        <div class="quiz-container glass reveal">
-            <div class="quiz-progress">
-                <div id="progressFill" class="progress-fill"></div>
-            </div>
-
-            <div id="quiz-content">
-                <!-- Questions will be injected here via JS -->
-            </div>
-
-            <div id="quiz-results" class="quiz-results">
-                <h2>Quiz Complete!</h2>
-                <div class="score-display"><span id="finalScore">0</span>/5</div>
-                <p id="resultMsg" class="result-message">Great effort! You're learning more about Rizal's legacy.</p>
-                <div class="hero-actions" style="justify-content: center;">
-                    <button onclick="location.reload()" class="btn btn-primary">Try Again</button>
-                    <a href="index.html" class="btn btn-outline">Back Home</a>
-                </div>
-            </div>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="grid gap-12 mb-12" style="grid-template-columns:2fr 1fr 1fr;">
+        <div>
+          <a href="index.html" class="logo flex items-center gap-3 mb-4">
+            <img src="images/logo_new.jpg" alt="Rizal Shrine Logo" class="h-10 w-10 rounded-full object-cover">
+            <span class="font-display font-bold text-primary text-lg">RIZAL SHRINE <span class="font-normal text-accent">| Dapitan City</span></span>
+          </a>
+          <p class="text-text-muted text-sm leading-relaxed max-w-xs">Preserving the legacy of Dr. Jose Rizal and the historical sanctuary of his four-year exile in Talisay, Dapitan City.</p>
         </div>
-    </main>
-
-    <footer class="footer">
-        <div class="container text-center">
-            <p>&copy; 2026 Rizal Shrine Dapitan City. Preserving National Heritage.</p>
-            <div class="social-links">
-                <a href="#">Facebook</a>
-                <a href="#">Instagram</a>
-                <a href="disclaimer.html">Disclaimer</a>
-            </div>
+        <div>
+          <h4 class="font-display font-bold text-primary mb-5 text-sm uppercase tracking-widest">Quick Links</h4>
+          <ul class="space-y-2.5">
+            <li><a href="index.html" class="text-text-muted text-sm hover:text-accent transition-colors">Home</a></li>
+            <li><a href="about.html" class="text-text-muted text-sm hover:text-accent transition-colors">About</a></li>
+            <li><a href="attractions.html" class="text-text-muted text-sm hover:text-accent transition-colors">Attractions</a></li>
+            <li><a href="gallery.html" class="text-text-muted text-sm hover:text-accent transition-colors">Gallery</a></li>
+            <li><a href="quiz.html" class="text-text-muted text-sm hover:text-accent transition-colors">Quiz</a></li>
+            <li><a href="contact.html" class="text-text-muted text-sm hover:text-accent transition-colors">Contact</a></li>
+          </ul>
         </div>
-    </footer>
+        <div>
+          <h4 class="font-display font-bold text-primary mb-5 text-sm uppercase tracking-widest">Visit Info</h4>
+          <ul class="space-y-3">
+            <li class="text-text-muted text-sm"><span class="font-semibold text-primary">Hours:</span><br>Tue–Sun, 8AM–4PM</li>
+            <li class="text-text-muted text-sm"><span class="font-semibold text-primary">Location:</span><br>Brgy. Talisay, Dapitan City</li>
+            <li class="text-text-muted text-sm"><span class="font-semibold text-primary">Admission:</span><br>Free (Park) · Small fee (Museum)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t pt-6 flex justify-between items-center flex-wrap gap-4" style="border-color:rgba(35,75,32,0.12);">
+        <p class="text-text-muted text-sm">&copy; 2026 Rizal Shrine Dapitan City. Preserving National Heritage.</p>
+        <div class="flex gap-6">
+          <a href="#" class="text-text-muted text-sm hover:text-accent transition-colors">Facebook</a>
+          <a href="#" class="text-text-muted text-sm hover:text-accent transition-colors">Instagram</a>
+          <a href="disclaimer.html" class="text-text-muted text-sm hover:text-accent transition-colors">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
 
-    <script type="module" src="js/script.js"></script>
-    <script>
-        const quizData = [
-            {
-                question: "Where was Jose Rizal exiled from 1892 to 1896?",
-                options: ["Manila", "Dapitan", "Cebu", "Vigan"],
-                correct: 1
-            },
-            {
-                question: "What was the name of the estate Rizal bought with his lottery winnings in Dapitan?",
-                options: ["Talisay", "Calamba", "Fort Santiago", "Bagumbayan"],
-                correct: 0
-            },
-            {
-                question: "Which species discovered by Rizal in Dapitan is a flying lizard?",
-                options: ["Apogonia rizali", "Rachophorus rizali", "Draco rizali", "Varanus dapitana"],
-                correct: 2
-            },
-            {
-                question: "Which structure served as Rizal's clinic and dormitory for his students?",
-                options: ["Casa Cuadrada", "Casa Redonda", "Casa Residencia", "Museum"],
-                correct: 1
-            },
-            {
-                question: "How many years did Dr. Jose Rizal stay in exile in Dapitan?",
-                options: ["2 years", "3 years", "4 years", "5 years"],
-                correct: 2
-            }
-        ];
+  <!-- FLOATING SHARE BUTTON -->
+  <button id="shareBtn" data-tooltip="Share Quiz" style="position:fixed;bottom:2rem;right:2rem;width:56px;height:56px;z-index:90;border:1px solid rgba(255,255,255,0.2);display:flex;align-items:center;justify-content:center;border-radius:50%;color:white;box-shadow:0 20px 40px rgba(0,0,0,0.2);" class="btn-primary">
+    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+  </button>
 
-        let currentQuestion = 0;
-        let score = 0;
+  <script type="module" src="js/script.js"></script>
+  <script>
+    const quizData = [
+      {
+        question: "Where was Jose Rizal exiled from 1892 to 1896?",
+        options: ["Manila", "Dapitan", "Cebu", "Vigan"],
+        correct: 1
+      },
+      {
+        question: "What was the name of the estate Rizal bought with his lottery winnings?",
+        options: ["Talisay", "Calamba", "Fort Santiago", "Bagumbayan"],
+        correct: 0
+      },
+      {
+        question: "Which species discovered by Rizal in Dapitan is a flying lizard?",
+        options: ["Apogonia rizali", "Rachophorus rizali", "Draco rizali", "Varanus dapitana"],
+        correct: 2
+      },
+      {
+        question: "Which structure served as Rizal's clinic and dormitory for his students?",
+        options: ["Casa Cuadrada", "Casa Redonda", "Casa Residencia", "Museum"],
+        correct: 1
+      },
+      {
+        question: "How many years did Dr. Jose Rizal stay in exile in Dapitan?",
+        options: ["2 years", "3 years", "4 years", "5 years"],
+        correct: 2
+      }
+    ];
 
-        const quizContent = document.getElementById('quiz-content');
-        const progressFill = document.getElementById('progressFill');
-        const resultsEl = document.getElementById('quiz-results');
-        const finalScoreEl = document.getElementById('finalScore');
-        const resultMsgEl = document.getElementById('resultMsg');
+    let currentQ = 0, score = 0;
+    const content = document.getElementById('quiz-content');
+    const progressFill = document.getElementById('progressFill');
+    const resultsEl = document.getElementById('quiz-results');
+    const finalScoreEl = document.getElementById('finalScore');
+    const resultMsgEl = document.getElementById('resultMsg');
 
-        function loadQuestion() {
-            if (currentQuestion >= quizData.length) {
-                showResults();
-                return;
-            }
+    function loadQuestion() {
+      if (currentQ >= quizData.length) { showResults(); return; }
+      const d = quizData[currentQ];
+      progressFill.style.width = `${(currentQ / quizData.length) * 100}%`;
+      content.innerHTML = `
+        <div style="animation:fadeUp 0.4s ease-out;">
+          <span class="eyebrow text-accent">Question ${currentQ + 1} of ${quizData.length}</span>
+          <h2 class="font-display font-bold text-2xl text-primary mt-2 mb-8" style="line-height:1.3;">${d.question}</h2>
+          <div style="display:flex;flex-direction:column;gap:0.875rem;">
+            ${d.options.map((opt, i) => `
+              <button onclick="selectOption(${i})" style="
+                display:flex;align-items:center;gap:1rem;
+                padding:1.25rem 1.75rem;
+                background:rgba(255,255,255,0.5);
+                backdrop-filter:blur(8px);
+                border:1px solid rgba(255,255,255,0.35);
+                border-radius:16px;cursor:pointer;
+                text-align:left;font-size:1rem;font-weight:500;
+                color:#1B3322;transition:all 0.25s ease;
+                font-family:'Inter',sans-serif;
+              " onmouseover="this.style.background='rgba(255,255,255,0.85)';this.style.borderColor='#234B20';this.style.transform='translateX(8px)';"
+                 onmouseout="this.style.background='rgba(255,255,255,0.5)';this.style.borderColor='rgba(255,255,255,0.35)';this.style.transform='translateX(0)';">
+                <span style="width:28px;height:28px;border:2px solid #234B20;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:700;color:#234B20;flex-shrink:0;">${String.fromCharCode(65 + i)}</span>
+                ${opt}
+              </button>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
 
-            const data = quizData[currentQuestion];
-            progressFill.style.width = `${(currentQuestion / quizData.length) * 100}%`;
+    function selectOption(index) {
+      if (index === quizData[currentQ].correct) score++;
+      currentQ++;
+      loadQuestion();
+    }
 
-            quizContent.innerHTML = `
-                <div class="question-card active">
-                    <span class="eyebrow">Question ${currentQuestion + 1} of ${quizData.length}</span>
-                    <h2 class="section-title" style="margin-top: 1rem;">${data.question}</h2>
-                    <div class="options-grid">
-                        ${data.options.map((option, index) => `
-                            <button class="option-btn" onclick="selectOption(${index})">
-                                <span class="option-indicator" style="width: 24px; height: 24px; border: 2px solid var(--accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.8rem; font-weight: 700;">${String.fromCharCode(65 + index)}</span>
-                                ${option}
-                            </button>
-                        `).join('')}
-                    </div>
-                </div>
-            `;
-        }
+    function showResults() {
+      content.style.display = 'none';
+      progressFill.style.width = '100%';
+      resultsEl.style.display = 'block';
+      finalScoreEl.textContent = `${score}/5`;
+      if (score === 5) resultMsgEl.textContent = "Outstanding! You're a true champion of Rizal's history.";
+      else if (score >= 3) resultMsgEl.textContent = "Great job! You have a solid understanding of Rizal's exile.";
+      else resultMsgEl.textContent = "Keep exploring the shrine to learn more about our national hero!";
+    }
 
-        function selectOption(index) {
-            const data = quizData[currentQuestion];
-            if (index === data.correct) {
-                score++;
-            }
-            currentQuestion++;
-            loadQuestion();
-        }
-
-        function showResults() {
-            quizContent.style.display = 'none';
-            progressFill.style.width = '100%';
-            resultsEl.classList.add('active');
-            finalScoreEl.textContent = score;
-
-            if (score === 5) {
-                resultMsgEl.textContent = "Outstanding! You're a true champion of Rizal's history.";
-            } else if (score >= 3) {
-                resultMsgEl.textContent = "Great job! You have a solid understanding of Rizal's exile.";
-            } else {
-                resultMsgEl.textContent = "Keep exploring the shrine to learn more about our national hero!";
-            }
-        }
-
-        document.addEventListener('DOMContentLoaded', loadQuestion);
-    </script>
+    document.addEventListener('DOMContentLoaded', loadQuestion);
+  </script>
 </body>
-
 </html>

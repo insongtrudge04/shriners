@@ -2,120 +2,161 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Attractions | Rizal Shrine Dapitan</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/jpeg" href="images/logo_new.jpg">
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attractions | Rizal Shrine Dapitan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/jpeg" href="images/logo_new.jpg">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <nav class="navbar" id="navbar">
-        <div class="container">
-            <a href="index.html" class="logo">
-                <img src="images/logo_new.jpg" alt="Rizal Shrine Logo" class="nav-logo">
-                 RIZAL SHRINE<span>| Dapitan City</span>
-            </a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="attractions.html" class="active">Attractions</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="quiz.html">Quiz</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-            <div class="menu-toggle" id="menu-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container flex justify-between items-center" style="margin:0;padding:0;">
+      <a href="index.html" class="logo flex items-center gap-3 text-primary font-display font-bold text-xl whitespace-nowrap">
+        <img src="images/logo_new.jpg" alt="Rizal Shrine Logo" class="h-9 w-9 rounded-full object-cover">
+        RIZAL SHRINE<span class="font-normal text-accent">| Dapitan City</span>
+      </a>
+      <ul class="nav-links flex gap-10 list-none">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="attractions.html" class="nav-link active">Attractions</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="menu-toggle hidden flex-col gap-1.5 cursor-pointer z-50" id="menu-toggle">
+        <span class="block w-7 h-0.5 bg-primary rounded"></span>
+        <span class="block w-7 h-0.5 bg-primary rounded"></span>
+        <span class="block w-7 h-0.5 bg-primary rounded"></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SMALL -->
+  <header class="hero hero-small" style="background-image: url('images/casa-redonda.jpg');">
+    <div class="hero-overlay"></div>
+    <div class="hero-content text-center">
+      <h1 class="text-white hero-fade">Sanctuaries of Genius</h1>
+      <p class="text-white/75 hero-fade">Explore the reconstructed structures where Rizal lived and worked.</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- ATTRACTIONS GRID -->
+    <section class="section" style="padding-top:6rem;">
+      <div class="container">
+        <div class="text-center mb-16 reveal reveal-up">
+          <span class="eyebrow text-accent">The Grounds</span>
+          <h2 class="section-title" style="margin-bottom:0.5rem;">Historical Treasures</h2>
+          <p class="text-text-muted" style="max-width:560px;margin:0 auto;">Four structures that tell the story of Rizal's productive exile in Talisay.</p>
         </div>
-    </nav>
-
-    <header class="hero hero-small" style="background-image: url('images/casa-redonda.jpg');">
-        <div class="hero-overlay"></div>
-        <div class="container hero-content">
-            <h1>Sanctuaries of Genius</h1>
-            <p>Explore the reconstructed structures where Rizal lived and worked.</p>
+        <div class="grid gap-8 stagger" style="grid-template-columns:repeat(2,1fr);">
+          <div class="card">
+            <div style="aspect-ratio:16/10;overflow:hidden;">
+              <img src="images/casa-cuadrada.jpg" alt="Casa Cuadrada" class="card-img">
+            </div>
+            <div class="p-8">
+              <h3 class="font-display text-xl font-bold text-primary mb-2">Casa Cuadrada</h3>
+              <p class="text-text-muted text-sm leading-relaxed">Rizal's main residence where his family stayed. It also included a workshop and sleeping quarters for his pupils. The square house reflects Rizal's practical architectural sensibility.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div style="aspect-ratio:16/10;overflow:hidden;">
+              <img src="images/casa-redonda.jpg" alt="Casa Redonda" class="card-img">
+            </div>
+            <div class="p-8">
+              <h3 class="font-display text-xl font-bold text-primary mb-2">Casa Redonda</h3>
+              <p class="text-text-muted text-sm leading-relaxed">An octagonal clinic and dormitory for students, where Rizal treated his many international patients — including eye surgeries using techniques he learned in Europe.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div style="aspect-ratio:16/10;overflow:hidden;">
+              <img src="images/museum-v2.jpg" alt="Rizaliana Museum" class="card-img">
+            </div>
+            <div class="p-8">
+              <h3 class="font-display text-xl font-bold text-primary mb-2">Rizaliana Museum</h3>
+              <p class="text-text-muted text-sm leading-relaxed">A repository of original relics, writings, and photographs from Rizal's productive four-year stay. Features his surgical instruments, correspondences, and personal effects.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div style="aspect-ratio:16/10;overflow:hidden;">
+              <img src="images/beach.png" alt="Talisay Beach Shore" class="card-img">
+            </div>
+            <div class="p-8">
+              <h3 class="font-display text-xl font-bold text-primary mb-2">Talisay Shoreline</h3>
+              <p class="text-text-muted text-sm leading-relaxed">The tranquil beach where Rizal wrote, reflected, and established a community water system using bamboo pipes — one of the earliest public waterworks in the region.</p>
+            </div>
+          </div>
         </div>
-    </header>
+      </div>
+    </section>
 
-    <main>
-        <section class="section attractions">
-            <div class="container">
-                <h2 class="section-title text-center reveal reveal-up">Historical Treasures</h2>
-                <div class="grid grid-2 stagger">
-                    <div class="card">
-                        <div class="card-image">
-                            <img src="images/casa-cuadrada.jpg" alt="Casa Cuadrada">
-                        </div>
-                        <div class="card-content">
-                            <h3>Casa Cuadrada</h3>
-                            <p>Rizal's main residence where his family stayed. It also included a workshop and sleeping quarters for his pupils.</p>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div class="card-image">
-                            <img src="images/casa-redonda.jpg" alt="Casa Redonda">
-                        </div>
-                        <div class="card-content">
-                            <h3>Casa Redonda</h3>
-                            <p>An octagonal clinic and dormitory for students, where Rizal treated his many international patients.</p>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div class="card-image">
-                            <img src="images/museum-v2.jpg" alt="Rizaliana Museum">
-                        </div>
-                        <div class="card-content">
-                            <h3>Rizaliana Museum</h3>
-                            <p>A repository of original relics, writings, and photographs from Rizal's productive four-year stay.</p>
-                        </div>
-                    </div>
-                     <div class="card">
-                        <div class="card-image">
-                            <img src="images/beach.png" alt="Dapitan Beach">
-                        </div>
-                        <div class="card-content">
-                            <h3>Talisay Shoreline</h3>
-                            <p>The tranquil beach where Rizal wrote, thought, and established a community water system.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Grounds Map Section -->
-        <section class="section map-interactive-section">
-            <div class="container">
-                <div class="section-header text-center reveal">
-                    <span class="eyebrow">Visual Guide</span>
-                    <h2 class="section-title">Explore the Grounds</h2>
-                    <p style="max-width: 700px; margin: 0 auto;">Use this illustrated map to navigate through the 16-hectare sanctuary and its historical landmarks.</p>
-                </div>
-                <div class="map-illustration-card glass reveal" style="padding: 1.5rem; margin-top: 4rem;">
-                    <div class="image-wrapper" style="aspect-ratio: auto; box-shadow: none;">
-                        <img src="images/grounds-map.jpg" alt="Rizal Shrine Grounds Map" class="img-responsive" style="border-radius: 12px; cursor: crosshair;">
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container text-center">
-            <p>&copy; 2026 Rizal Shrine Dapitan City. Preserving National Heritage.</p>
-            <div class="social-links">
-                <a href="#">Facebook</a>
-                <a href="#">Instagram</a>
-                <a href="disclaimer.html">Disclaimer</a>
-            </div>
+    <!-- GROUNDS MAP -->
+    <section class="section secondary-bg">
+      <div class="container">
+        <div class="text-center mb-12 reveal reveal-up">
+          <span class="eyebrow text-accent">Visual Guide</span>
+          <h2 class="section-title" style="margin-bottom:0.5rem;">Explore the Grounds</h2>
+          <p class="text-text-muted" style="max-width:600px;margin:0 auto;">Use this illustrated map to navigate through the 16-hectare sanctuary and its historical landmarks.</p>
         </div>
-    </footer>
+        <div class="glass reveal reveal-up" style="padding:1.25rem;border-radius:28px;">
+          <img src="images/grounds-map.jpg" alt="Rizal Shrine Grounds Map" class="w-full object-cover" style="border-radius:20px;cursor:crosshair;">
+        </div>
+      </div>
+    </section>
+  </main>
 
-    <script type="module" src="js/script.js"></script>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="grid gap-12 mb-12" style="grid-template-columns:2fr 1fr 1fr;">
+        <div>
+          <a href="index.html" class="logo flex items-center gap-3 mb-4">
+            <img src="images/logo_new.jpg" alt="Rizal Shrine Logo" class="h-10 w-10 rounded-full object-cover">
+            <span class="font-display font-bold text-primary text-lg">RIZAL SHRINE <span class="font-normal text-accent">| Dapitan City</span></span>
+          </a>
+          <p class="text-text-muted text-sm leading-relaxed max-w-xs">Preserving the legacy of Dr. Jose Rizal and the historical sanctuary of his four-year exile in Talisay, Dapitan City.</p>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-primary mb-5 text-sm uppercase tracking-widest">Quick Links</h4>
+          <ul class="space-y-2.5">
+            <li><a href="index.html" class="text-text-muted text-sm hover:text-accent transition-colors">Home</a></li>
+            <li><a href="about.html" class="text-text-muted text-sm hover:text-accent transition-colors">About</a></li>
+            <li><a href="attractions.html" class="text-text-muted text-sm hover:text-accent transition-colors">Attractions</a></li>
+            <li><a href="gallery.html" class="text-text-muted text-sm hover:text-accent transition-colors">Gallery</a></li>
+            <li><a href="quiz.html" class="text-text-muted text-sm hover:text-accent transition-colors">Quiz</a></li>
+            <li><a href="contact.html" class="text-text-muted text-sm hover:text-accent transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-primary mb-5 text-sm uppercase tracking-widest">Visit Info</h4>
+          <ul class="space-y-3">
+            <li class="text-text-muted text-sm"><span class="font-semibold text-primary">Hours:</span><br>Tue–Sun, 8AM–4PM</li>
+            <li class="text-text-muted text-sm"><span class="font-semibold text-primary">Location:</span><br>Brgy. Talisay, Dapitan City</li>
+            <li class="text-text-muted text-sm"><span class="font-semibold text-primary">Admission:</span><br>Free (Park) · Small fee (Museum)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t pt-6 flex justify-between items-center flex-wrap gap-4" style="border-color:rgba(35,75,32,0.12);">
+        <p class="text-text-muted text-sm">&copy; 2026 Rizal Shrine Dapitan City. Preserving National Heritage.</p>
+        <div class="flex gap-6">
+          <a href="#" class="text-text-muted text-sm hover:text-accent transition-colors">Facebook</a>
+          <a href="#" class="text-text-muted text-sm hover:text-accent transition-colors">Instagram</a>
+          <a href="disclaimer.html" class="text-text-muted text-sm hover:text-accent transition-colors">Disclaimer</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING SHARE BUTTON -->
+  <button id="shareBtn" data-tooltip="Share Attractions" style="position:fixed;bottom:2rem;right:2rem;width:56px;height:56px;z-index:90;border:1px solid rgba(255,255,255,0.2);display:flex;align-items:center;justify-content:center;border-radius:50%;color:white;box-shadow:0 20px 40px rgba(0,0,0,0.2);" class="btn-primary">
+    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+  </button>
+
+  <script type="module" src="js/script.js"></script>
 </body>
 </html>
